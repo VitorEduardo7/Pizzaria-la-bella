@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Login | La Bella Pizza</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="login-container">
+    <h2>Área Administrativa</h2>
+    <form id="loginForm">
+      <input type="text" id="usuario" placeholder="Usuário" required>
+      <input type="password" id="senha" placeholder="Senha" required>
+      <button type="submit">Entrar</button>
+    </form>
+    <a href="index.html" class="voltar">← Voltar</a>
+  </main>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const user = document.getElementById("usuario").value;
+      const pass = document.getElementById("senha").value;
+
+      // Simples verificação de credenciais (exemplo básico)
+      if (user === "admin" && pass === "1234") {
+        window.location.href = "admin.html";
+      } else {
+        alert("Usuário ou senha incorretos!");
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin | La Bella Pizza</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Painel do Administrador</h1>
+    <a href="index.html" class="voltar">← Sair</a>
+  </header>
+
+  <main class="admin">
+    <h2>Funcionários</h2>
+
+    <!-- Formulário -->
+    <form id="formFuncionario">
+      <input type="text" id="nome" placeholder="Nome do Funcionário" required>
+      <input type="text" id="cargo" placeholder="Cargo" required>
+      <input type="text" id="telefone" placeholder="Telefone" required>
+      <input type="text" id="turno" placeholder="Turno" required>
+      <button type="submit">Adicionar Funcionário</button>
+    </form>
+
+    <!-- Tabela -->
+    <table class="tabela-funcionarios" id="tabelaFuncionarios">
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Cargo</th>
+          <th>Telefone</th>
+          <th>Turno</th>
+        </tr>
+      </thead>
+      <tbody id="corpoTabela"></tbody>
+    </table>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
